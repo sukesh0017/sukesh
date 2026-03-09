@@ -1,3 +1,3 @@
 # sukesh
 This my first Git Repository
-Author - sukesh
+Name - sukesh
